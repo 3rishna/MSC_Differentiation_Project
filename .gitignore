@@ -1,0 +1,30 @@
+# Python environment
+.venv/
+
+# Python temporary files
+__pycache__/
+*.pyc
+
+# macOS files
+.DS_Store
+
+# VS Code settings
+.vscode/
+
+# Research datasets
+data/raw/*
+data/processed/*
+
+# Generated analysis results
+results/tables/*
+results/figures/*
+
+# Preserve folder structure
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!results/tables/.gitkeep
+!results/figures/.gitkeep
+
+# Private configuration
+.env
+.env.*

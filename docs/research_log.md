@@ -24,8 +24,6 @@ Early osteogenic and adipogenic differentiation of human MSCs.
 
 **Output:** Metadata fields and sample information.
 
-**Status:** Not started.
-
 **Status:** Completed initial metadata inspection.
 
 **Findings:**
@@ -266,12 +264,6 @@ data/processed/probe_annotation.csv
 
 **Retained probes:** 15,962
 
-**Matched probes:** Pending execution.
-
-**Unique annotated genes:** Pending execution.
-
-**Status:** In progress.
-
 **Matched probes:** 15,962
 **Unmatched probes:** 0
 **Probes without gene symbols:** 425
@@ -279,6 +271,8 @@ data/processed/probe_annotation.csv
 **Status:** Completed.
 
 ## Script 15 — Baseline Comparison
+
+**Status:** Completed
 
 **Purpose:** Investigate whether the AD-labelled and
 OS-labelled undifferentiated baseline samples have
@@ -289,7 +283,7 @@ similar expression profiles.
 - data/processed/sample_metadata.csv
 
 **Method:**
-- Identified six undifferentiated baseline samples.
+- Identified six undifferentiated baseline samples (three AD-labelled and three OS-labelled).
 - Calculated mean expression per probe in each group.
 - Calculated Pearson correlation between group means.
 - Visualised baseline expression agreement.
@@ -298,31 +292,17 @@ similar expression profiles.
 - results/figures/baseline_comparison.png
 - results/tables/baseline_summary.csv
 
-**Results:** Pending execution.
-
-**Status:** In progress.
-
-## Script 15 — Baseline Comparison
-
-**Status:** Completed
-
-**Input:** Filtered expression matrix and sample metadata.
-
-**Samples:** Six undifferentiated baseline samples (three AD-labelled and three OS-labelled).
-
 **Observations:**
 - The baseline group means show strong overall agreement.
 - Most probe-expression measurements lie near the identity line.
 - Some individual probes differ between baseline groups.
 - Overall similarity does not prove statistical equivalence.
 
-**Baseline correlation:** [Insert calculated value]
-
-**Median absolute difference:** [Insert calculated value]
-
 **Decision:** Baseline pooling has not yet been justified. Separate baseline labels will be preserved until the statistical design is finalised.
 
 ## Script 16 — Experimental Design Preparation
+
+**Status:** Completed
 
 **Purpose:** Prepare sample groups and preliminary
 comparisons for differential-expression analysis.
@@ -346,12 +326,6 @@ data/processed/sample_metadata.csv
 - Final statistical contrasts require design approval.
 - No statistical tests were performed.
 
-**Status:** Pending execution.
-
-## Script 16 — Experimental Design Preparation
-
-**Status:** Completed
-
 **Results:**
 - 69 samples verified.
 - 23 experimental groups identified.
@@ -359,13 +333,7 @@ data/processed/sample_metadata.csv
 - Six undifferentiated baseline samples.
 - 21 preliminary comparisons generated.
 
-**Outputs:**
-- results/tables/experimental_design.csv
-- results/tables/planned_comparisons.csv
-
 **Next stage:** Set up the limma statistical analysis environment and finalise the statistical contrasts.
-
-**Important:** Baseline labels remain separate, and pairing across time points has not been established.
 
 ## Script 17 — limma Statistical Design
 
@@ -566,7 +534,7 @@ expression scale, not necessarily log2 fold changes.
 
 ## Script 23 — Cross-Dataset Comparison Visualisations
 
-**Status:** Pending successful execution.
+**Status:** Completed by all four members.
 
 **Purpose:** Visualise candidate gene matching and donor-level expression-direction agreement across discovery and validation datasets.
 
@@ -581,27 +549,6 @@ expression scale, not necessarily log2 fold changes.
 - Compared AD-minus-OS expression differences between validation donors H48 and H63.
 - Identified genes satisfying the previously defined directional-support rule.
 - Retained one validation expression-difference record per gene for the donor comparison.
-
-**Expected results:**
-- Discovery candidate genes: 469
-- Matched candidate genes: 409
-- Directionally supported genes: 229
-- Directional agreement among matched genes: 56.0%
-
-**Outputs:**
-- results/figures/cross_dataset_summary.png
-- results/figures/validation_donor_agreement.png
-
-**Limitations:**
-- The figures provide descriptive evidence rather than formal statistical replication.
-- The discovery and validation datasets differ in cell source, technology and collection time.
-- Directional agreement does not establish early biomarker performance or predictive accuracy.
-
-## Script 23 — Cross-Dataset Comparison Visualisations
-
-**Status:** Completed by all four members.
-
-**Purpose:** Visualise candidate gene matching and donor-level directional agreement.
 
 **Results:**
 - Discovery candidate genes: 469
@@ -624,7 +571,8 @@ expression scale, not necessarily log2 fold changes.
 - Different collection times and cell sources.
 - Different gene-expression measurement technologies.
 - Only two independent validation donors.
-- Directional agreement is not statistical confirmation of biomarker performance.
+- The figures provide descriptive evidence rather than formal statistical replication.
+- Directional agreement does not establish early biomarker performance or predictive accuracy.
 
 **Conclusion:** The figures provide descriptive support for cross-dataset consistency, while early-time-point replication remains unestablished.
 
@@ -669,7 +617,7 @@ expression scale, not necessarily log2 fold changes.
 
 ## Script 25 — Biological Interpretation
 
-**Status:** Pending successful execution.
+**Status:** Completed by all four members.
 
 **Purpose:** Interpret the top 20 early molecular marker candidates using published biological evidence.
 
@@ -683,10 +631,10 @@ expression scale, not necessarily log2 fold changes.
 - Flagged genes requiring additional literature review.
 - Preserved original discovery rankings and cross-dataset evidence categories.
 
-**Expected results:**
-- Candidate genes assessed: 20
-- Genes with initial reviewed references: 6
-- Genes requiring additional literature review: 14
+**Results:**
+- 20 prioritised candidate genes assessed.
+- 6 genes received initial literature annotations.
+- 14 genes require additional literature review.
 
 **Output:**
 - results/tables/biological_interpretation.csv
@@ -696,32 +644,7 @@ expression scale, not necessarily log2 fold changes.
 - General gene function does not establish lineage specificity.
 - Literature support does not constitute independent validation of our candidate markers.
 
-**Next step:** Complete literature screening and scientific quality checks before preparing the final research report.
-
-## Script 25 — Biological Interpretation
-
-**Status:** Completed by all four members.
-
-**Results:**
-- 20 prioritised candidate genes assessed.
-- 6 genes received initial literature annotations.
-- 14 genes require additional literature review.
-
-**Output:**
-- results/tables/biological_interpretation.csv
-
-**Conclusion:** Initial biological evidence was organised for interpreting candidate genes. Further reference verification and literature review are required.
-
-## Script 26 — Candidate Consistency Review
-
-**Purpose:** Compare early interaction directions with direct AD-versus-OS differences at 24 hours in the discovery dataset and day 3 in the independent dataset.
-
-**Output:**
-- results/tables/final_candidate_consistency.csv
-
-**Limitation:** This is a descriptive cross-time comparison, not formal validation of early biomarkers.
-
-**Status:** Pending execution.
+**Next step:** Complete literature screening, reference verification and scientific quality checks before preparing the final research report.
 
 ## Script 26 — Final Candidate Consistency Review
 

@@ -1,0 +1,21 @@
+Exploratory_Rank,Symbol,Earliest_Time_Hours,Candidate_Probes,Probe_IDs,Direction,Best_FDR_Second,Matched,All_Probes_Supportive,Probe_Direction_Consistent,Evidence_Category,Priority_Order
+1,NR4A2,0.5,2,ILMN_1782305; ILMN_2339955,Greater_AD_response,1.14236239224345e-14,True,True,True,Cross_dataset_directional_support,0
+2,RASD1,0.5,1,ILMN_1740426,Greater_AD_response,1.24513980281511e-12,True,True,True,Cross_dataset_directional_support,0
+3,CHMP1B,0.5,1,ILMN_1763265,Greater_AD_response,3.97263578834778e-10,True,True,True,Cross_dataset_directional_support,0
+4,EGR2,0.5,1,ILMN_1743199,Greater_OS_response,3.65136760470434e-08,True,True,True,Cross_dataset_directional_support,0
+5,JUN,0.5,1,ILMN_1806023,Greater_OS_response,7.26289863904494e-08,True,True,True,Cross_dataset_directional_support,0
+6,KLF6,0.5,1,ILMN_1700727,Greater_OS_response,0.0043793578930596,True,True,True,Cross_dataset_directional_support,0
+7,ZNF331,1.0,2,ILMN_1711199; ILMN_2362232,Greater_AD_response,4.4291051240395705e-15,True,True,True,Cross_dataset_directional_support,0
+8,NR4A1,1.0,2,ILMN_2408566; ILMN_2410145,Greater_AD_response,9.592522949689721e-14,True,True,True,Cross_dataset_directional_support,0
+9,PDE4D,1.0,1,ILMN_1791483,Greater_AD_response,9.10778799859634e-12,True,True,True,Cross_dataset_directional_support,0
+10,HOXA5,1.0,1,ILMN_1753613,Greater_AD_response,6.25487991076211e-10,True,True,True,Cross_dataset_directional_support,0
+11,SPRY4,1.0,1,ILMN_2086105,Greater_OS_response,6.25487991076211e-10,True,True,True,Cross_dataset_directional_support,0
+12,IER3,1.0,1,ILMN_1682717,Greater_OS_response,5.96979114645859e-09,True,True,True,Cross_dataset_directional_support,0
+13,FUT4,1.0,1,ILMN_1792072,Greater_OS_response,8.19253900246349e-09,True,True,True,Cross_dataset_directional_support,0
+14,CTH,1.0,3,ILMN_1777060; ILMN_2305112; ILMN_2305116,Greater_AD_response,1.45972298434286e-07,True,True,True,Cross_dataset_directional_support,0
+15,FILIP1L,1.0,3,ILMN_1730906; ILMN_1738578; ILMN_2391150,Greater_OS_response,1.45972298434286e-07,True,True,True,Cross_dataset_directional_support,0
+16,FOXQ1,1.0,1,ILMN_1669046,Greater_AD_response,2.26887841867593e-07,True,True,True,Cross_dataset_directional_support,0
+17,DACT1,1.0,2,ILMN_1801068; ILMN_2328094,Greater_OS_response,2.87680668332201e-07,True,True,True,Cross_dataset_directional_support,0
+18,IER5,1.0,1,ILMN_1721833,Greater_OS_response,1.49832383763577e-06,True,True,True,Cross_dataset_directional_support,0
+19,PTP4A1,1.0,1,ILMN_1760575,Greater_AD_response,3.88225603462781e-05,True,True,True,Cross_dataset_directional_support,0
+20,EGR1,1.0,1,ILMN_1762899,Greater_OS_response,6.67664128325359e-05,True,True,True,Cross_dataset_directional_support,0

@@ -1,0 +1,22 @@
+Comparison,Treatment_Group,Reference_Group,Purpose
+AD_0.5h_vs_AD_0h,AD_0.5h,AD_0h,Adipogenic response relative to baseline
+OS_0.5h_vs_OS_0h,OS_0.5h,OS_0h,Osteogenic response relative to baseline
+AD_0.5h_vs_OS_0.5h,AD_0.5h,OS_0.5h,Compare differentiation conditions at matched time
+AD_1h_vs_AD_0h,AD_1h,AD_0h,Adipogenic response relative to baseline
+OS_1h_vs_OS_0h,OS_1h,OS_0h,Osteogenic response relative to baseline
+AD_1h_vs_OS_1h,AD_1h,OS_1h,Compare differentiation conditions at matched time
+AD_2h_vs_AD_0h,AD_2h,AD_0h,Adipogenic response relative to baseline
+OS_2h_vs_OS_0h,OS_2h,OS_0h,Osteogenic response relative to baseline
+AD_2h_vs_OS_2h,AD_2h,OS_2h,Compare differentiation conditions at matched time
+AD_3h_vs_AD_0h,AD_3h,AD_0h,Adipogenic response relative to baseline
+OS_3h_vs_OS_0h,OS_3h,OS_0h,Osteogenic response relative to baseline
+AD_3h_vs_OS_3h,AD_3h,OS_3h,Compare differentiation conditions at matched time
+AD_6h_vs_AD_0h,AD_6h,AD_0h,Adipogenic response relative to baseline
+OS_6h_vs_OS_0h,OS_6h,OS_0h,Osteogenic response relative to baseline
+AD_6h_vs_OS_6h,AD_6h,OS_6h,Compare differentiation conditions at matched time
+AD_12h_vs_AD_0h,AD_12h,AD_0h,Adipogenic response relative to baseline
+OS_12h_vs_OS_0h,OS_12h,OS_0h,Osteogenic response relative to baseline
+AD_12h_vs_OS_12h,AD_12h,OS_12h,Compare differentiation conditions at matched time
+AD_24h_vs_AD_0h,AD_24h,AD_0h,Adipogenic response relative to baseline
+OS_24h_vs_OS_0h,OS_24h,OS_0h,Osteogenic response relative to baseline
+AD_24h_vs_OS_24h,AD_24h,OS_24h,Compare differentiation conditions at matched time

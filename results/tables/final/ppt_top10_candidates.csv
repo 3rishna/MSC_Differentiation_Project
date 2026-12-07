@@ -1,0 +1,11 @@
+Rank,Gene,Earliest_Hours,Relative_Response,Evidence
+1,NR4A2,0.5,AD,Cross_dataset_directional_support
+2,RASD1,0.5,AD,Cross_dataset_directional_support
+3,CHMP1B,0.5,AD,Cross_dataset_directional_support
+4,EGR2,0.5,OS,Cross_dataset_directional_support
+5,JUN,0.5,OS,Cross_dataset_directional_support
+6,KLF6,0.5,OS,Cross_dataset_directional_support
+7,ZNF331,1.0,AD,Cross_dataset_directional_support
+8,NR4A1,1.0,AD,Cross_dataset_directional_support
+9,PDE4D,1.0,AD,Cross_dataset_directional_support
+10,HOXA5,1.0,AD,Cross_dataset_directional_support
